@@ -170,6 +170,8 @@ function legit_scripts() {
 
 	wp_enqueue_script( 'legit-skip-link-focus-fix', get_template_directory_uri() . '/js/skip-link-focus-fix.js', array(), '20151215', true );
 
+	wp_enqueue_script( 'legit-dark-mode', get_template_directory_uri() . '/js/dark-mode.js', array(), '1.0.0', true );
+
 	//wp_enqueue_script( 'fitVids', get_template_directory_uri() . '/js/jquery.fitvids.js', array( 'jquery' ), '1.2.0', true );
 
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
