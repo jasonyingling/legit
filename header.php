@@ -63,7 +63,14 @@
 			<button class="js-open-site-search legit-button-white legit-search">
 				<span class="screen-reader-text">Search</span><?php echo legit_get_icon_svg( 'search' ); ?>
 			</button>
-			
+			<button class="js-dark-mode-toggle legit-button-white legit-dark-mode-toggle" aria-label="Toggle dark mode">
+				<span class="screen-reader-text">Toggle Dark Mode</span>
+				<svg class="dark-mode-icon" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+					<path class="sun-icon" d="M10 13a3 3 0 100-6 3 3 0 000 6zm0 1a4 4 0 110-8 4 4 0 010 8zm0-11a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zm0 13a.5.5 0 01.5.5v1a.5.5 0 01-1 0v-1a.5.5 0 01.5-.5zm7-7a.5.5 0 010 1h-1a.5.5 0 010-1h1zM4 10a.5.5 0 010-1H3a.5.5 0 010 1h1zm11.364-6.364a.5.5 0 010 .707l-.707.707a.5.5 0 11-.707-.707l.707-.707a.5.5 0 01.707 0zM6.05 14.95a.5.5 0 010 .707l-.707.707a.5.5 0 01-.707-.707l.707-.707a.5.5 0 01.707 0zm9.607 0a.5.5 0 01-.707 0l-.707-.707a.5.5 0 11.707-.707l.707.707a.5.5 0 010 .707zM5.343 5.343a.5.5 0 01-.707 0l-.707-.707a.5.5 0 11.707-.707l.707.707a.5.5 0 010 .707z"/>
+					<path class="moon-icon" style="display: none;" d="M10 2a8 8 0 108 8 8.009 8.009 0 00-8-8zm0 14a6 6 0 116-6 6.007 6.007 0 01-6 6zm0-10a4 4 0 00-4 4 .5.5 0 01-1 0 5 5 0 015-5 .5.5 0 010 1z"/>
+				</svg>
+			</button>
+
 		</nav><!-- #site-navigation -->
 	</header><!-- #masthead -->
 
